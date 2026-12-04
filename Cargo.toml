@@ -89,13 +89,13 @@ members = [
 bellpepper-core = { version = "0.4.0", default-features = false }
 bellpepper = { version = "0.4.0", default-features = false }
 blake2s_simd = "1.0.1"
-blstrs = { version = "0.7.0" }
-ff = "0.13.0"
+blstrs = { version = "0.8.0" }
+ff = "0.14.0"
 libm = "0.2.8"
 generic-array = "1.0"
-pasta_curves = { version = "0.5" }
+pasta_curves = { version = "0.6" }
 ec-gpu = { version = "0.2.0" }
-ec-gpu-gen = { version = "0.7.0" }
+ec-gpu-gen = { version = "0.8.0" }
 log = "0.4.19"
 byteorder = "1"
 
